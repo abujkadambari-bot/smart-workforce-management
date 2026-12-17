@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Build files
+build/
+coverage/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Local credentials
+google-services.json
+GoogleService-Info.plist
+*.jks
+*.keystore

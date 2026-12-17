@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Graphix",
+    "slug": "graphix-attendance-system",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
